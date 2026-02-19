@@ -1,0 +1,6 @@
+
+{
+  "name": "HammerClub",
+  "description": "A high-performance real-time auction aggregator providing a Bloomberg Terminal-style experience for collectors and investors.",
+  "requestFramePermissions": []
+}
